@@ -4,5 +4,6 @@ Even though I grow as an anti apple for 30 years, I have been converted in 2011 
 
 it is worth noticing that Apple has done a pretty good job at packaging linux, despite the fact that people pretend it is only 99.9 linux. Having ubuntu 16.04 I must admit that compatibility issue are not frequent or easy to overcome.
 
+***
+
 #Long story short : I have decided to explore OpenCL instead of CUDA.
-****
