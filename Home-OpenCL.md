@@ -4,6 +4,8 @@ Even though I grow as an anti apple for 30 years, I have been converted in 2011 
 
 it is worth noticing that Apple has done a pretty good job at packaging linux, despite the fact that people pretend it is only 99.9 linux. Having ubuntu 16.04 I must admit that compatibility issue are not frequent or easy to overcome.
 
+Let's be honest CUDA is way ahead of OpenCL, however history has proven that quality does not always triumph, in the case I prefer openness than proprietary. Furthermore benchmark do prove that OpenCL is achieving already great result.
+
 ***
 
 #Long story short : I have decided to explore OpenCL instead of CUDA.
