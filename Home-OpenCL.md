@@ -53,13 +53,15 @@ Assuming output[i] is the i<sup>th</sup> element of vector output.
 
 The kernel will apply the three operations to the input and return the output.
 
-output[i] = input[i] * input[i]
-output[i] = sqrt(output[i])
-output[i] = log[output[i])
+```
+output[i] = input[i] * input[i];
+output[i] = sqrt(output[i]);
+output[i] = log[output[i]);
+```
 
 ####Remark
 
-I play around with operations, loop and so on, but ultimately I just tool 3 simple instructions so see how much the benefit can offset the overhead.
+I play around with many features of OpenCL, ultimately I just took 3 simple instructions to see how much needs to be consider to offset the overhead (creating kernel, memory management in-out).
 
 
 ###OpenCL on GPU results
