@@ -14,7 +14,8 @@ Let's be honest CUDA is way ahead of OpenCL, however history has proven that qua
 
 when I started to explore the potential of GPUs, my first question was : "why can't I use my basic graphic card on my macbook pro to prove  the point that GPU has computing power that can significantly outperform CPU for particular  computation”. Ok, you will tell me, I did not want to do any test, engineers have achieved that already thus the graphic card!!! Anyway, I am like a kid, I like to do it by myself and try it by myself and admire what technology can produce.
 
-My basic use case to get my feet wet was to **measure** how much operations should I apply to a vector of scalar to get the benefit of the GPU (this is the goal of [SimpleOpenCL](https://github.com/bigleuxenchef/GPU/tree/master/SimpleOpenCL). Then I face my first few challenges :
+My basic use case to get my feet wet was to **measure** how much operations should I apply to a vector of scalar to get the benefit of the GPU (this is the goal of [SimpleOpenCL](https://github.com/bigleuxenchef/GPU/tree/master/SimpleOpenCL). Then I face my first few challenges:
+
 * How to measure the benefit
 * what to compare ?
 
@@ -30,18 +31,20 @@ I started to have many errors that for an experienced C programmer that I though
 
 This is at that very moment I started to discover the true power of OpenCL (or CUDA):
 
-*the power of C (ok for the millenial it sounds old school)  with the flexibility of the just in time compilation
-*Portability across platform, across OS. 
-*OpenCL is agnostic of whether you run on GPU or CPU.
+* The power of C (ok for the millenial it sounds old school)  with the flexibility of the just in time compilation
+* Portability across platform, across OS. 
+* OpenCL is agnostic of whether you run on GPU or CPU.
  
 
 ### Understanding what is installed on your machine
 
+[StatusOpenCL](https://github.com/bigleuxenchef/GPU/tree/master/Status%20Open%20CL)
 
-#How to Measure performance
+### How to Measure performance
 
-#OpenCL : code agnostic of GPU vs. CPU
+This big question will be treated in a different [room](https://github.com/bigleuxenchef/Profiling-Code)
 
+See below the three cases hat illustrates 
 
 #Alleluia
 
