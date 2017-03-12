@@ -18,6 +18,24 @@ My basic use case to get my feet wet was to **measure** how much operations shou
 * How to measure the benefit
 * what to compare ?
 
+__first and foremost how can I make my first GPU program?__
+
+#GPU ‘Hello World’
+
+### Reusing and adapting what many have done before you
+
+Surprisingly, I was very surprised when taking program as is that people did not really made a very comprehensive and portable ‘Hello world’ program.
+I started to have many errors that for an experienced C programmer that I thought I was were not necessarily difficult to understand, however to fix them I needed to go back to basics and learn a bit more about GPU architecture to help me fixing them in understanding the fix I am doing rather than try and error.
+
+This is at that very moment I started to discover the true power of OpenCL (or CUDA).
+-OpenCL has the power of C with the flexibility of the just in time compilation
+-OpenCL is portable 
+-OpenCL is agnostic of whether you run on GPU or CPU.
+ 
+
+### Understanding what is installed on your machine
+
+
 #How to Measure performance
 
 #OpenCL : code agnostic of GPU vs. CPU
