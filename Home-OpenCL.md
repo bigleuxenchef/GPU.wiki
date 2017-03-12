@@ -27,10 +27,11 @@ __first and foremost how can I make my first GPU program?__
 Surprisingly, I was very surprised when taking program as is that people did not really made a very comprehensive and portable ‘Hello world’ program.
 I started to have many errors that for an experienced C programmer that I thought I was were not necessarily difficult to understand, however to fix them I needed to go back to basics and learn a bit more about GPU architecture to help me fixing them in understanding the fix I am doing rather than try and error.
 
-This is at that very moment I started to discover the true power of OpenCL (or CUDA).
--OpenCL has the power of C with the flexibility of the just in time compilation
--OpenCL is portable 
--OpenCL is agnostic of whether you run on GPU or CPU.
+This is at that very moment I started to discover the true power of OpenCL (or CUDA):
+
+*the power of C (ok for the millenial it sounds old school)  with the flexibility of the just in time compilation
+*Portability across platform, across OS. 
+*OpenCL is agnostic of whether you run on GPU or CPU.
  
 
 ### Understanding what is installed on your machine
@@ -39,4 +40,65 @@ This is at that very moment I started to discover the true power of OpenCL (or C
 #How to Measure performance
 
 #OpenCL : code agnostic of GPU vs. CPU
+
+
+#Alleluia
+
+##The Case
+
+Take a vector of 512,000,000 float and apply to each element the following transformation :
+
+Assuming input[i] is the i^(th) element of vector input.
+
+
+
+###OpenCL on GPU results
+
+```
+GPU device name : Intel(R) Iris(TM) Graphics 6100 
+Parallel compute units: 48
+workgroup size 256
+Number of Batch 4 - Batch Size 128000000 - steps 512000000
+ 0.00002	seconds to allocate memory
+ 2.36028	seconds to initialize memory
+ 0.00682	seconds to find devices
+ 0.01188	seconds to create context
+ 0.00526	seconds to create command queue
+ 0.00001	seconds to find create program
+ 0.00080	seconds to build program
+ 0.00006	seconds to construct kernel
+ 2.12697	seconds to populate input queues
+ 0.22442	seconds to execute program
+ 0.53503	seconds to read output queues
+ 0.00000	seconds to test results sequentially
+===================================================
+ 5.36207	total seconds to run
+Elapsed time: 8.67741.
+bye ...
+```
+
+###OpenCL on CPU results
+
+```
+CPU device name : Intel(R) Core(TM) i5-5257U CPU @ 2.70GHz 
+Parallel compute units: 4
+workgroup size 128
+Number of Batch 4 - Batch Size 128000000 - steps 512000000
+ 0.00003	seconds to allocate memory
+ 2.49527	seconds to initialize memory
+ 0.00201	seconds to find devices
+ 0.00005	seconds to create context
+ 0.00001	seconds to create command queue
+ 0.00001	seconds to find create program
+ 0.00127	seconds to build program
+ 0.00023	seconds to construct kernel
+ 6.78042	seconds to populate input queues
+ 4.35412	seconds to execute program
+ 2.40415	seconds to read output queues
+ 0.00000	seconds to test results sequentially
+===================================================
+16.12326	total seconds to run
+Elapsed time: 11.0872.
+bye ...
+```
 
