@@ -152,4 +152,17 @@ CL_DEVICE_TYPE_CPU
 ####MacBook Pro 13"
 
 ```
+CL_PLATFORM_VENDOR  |  [0] Apple
+Device[0] Intel(R) Core(TM) i5-5257U CPU @ 2.70GHz supports OpenCL 1.2 
+ 1.1 Hardware version: OpenCL 1.2 
+ 1.2 Software version: 1.1
+ 1.3 OpenCL C version: OpenCL C 1.2 
+ 1.4 Parallel compute units: 4
+CL_DEVICE_TYPE_CPU
+Device[1] Intel(R) Iris(TM) Graphics 6100 supports OpenCL 1.2 
+ 2.1 Hardware version: OpenCL 1.2 
+ 2.2 Software version: 1.2(Sep 25 2016 23:45:03)
+ 2.3 OpenCL C version: OpenCL C 1.2 
+ 2.4 Parallel compute units: 48
+CL_DEVICE_TYPE_GPU
 ```
