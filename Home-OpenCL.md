@@ -8,4 +8,17 @@ Let's be honest CUDA is way ahead of OpenCL, however history has proven that qua
 
 ***
 
-#Long story short : I have decided to explore OpenCL instead of CUDA.
+**Long story short : I have decided to explore OpenCL instead of CUDA.**
+
+#GPU is a reality everywhere today.
+
+when I started to explore the potential of GPUs, my first question was : "why can't I use my basic graphic card on my macbook pro to prove  the point that GPU has computing power that can significantly outperform CPU for particular  computation”. Ok, you will tell me, I did not want to do any test, engineers have achieved that already thus the graphic card!!! Anyway, I am like a kid, I like to do it by myself and try it by myself and admire what technology can produce.
+
+My basic use case to get my feet wet was to **measure** how much operations should I apply to a vector of scalar to get the benefit of the GPU (this is the goal of [SimpleOpenCL](https://github.com/bigleuxenchef/GPU/tree/master/SimpleOpenCL). Then I face my first few challenges :
+* How to measure the benefit
+* what to compare ?
+
+#How to Measure performance
+
+#OpenCL : code agnostic of GPU vs. CPU
+
