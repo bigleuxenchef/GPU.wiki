@@ -48,8 +48,18 @@ This is at that very moment I started to discover the true power of OpenCL (or C
 
 Take a vector of 512,000,000 float and apply to each element the following transformation :
 
-Assuming input[i] is the i^(th) element of vector input.
+Assuming input[i] is the i<sup>th</sup> element of vector input.
+Assuming output[i] is the i<sup>th</sup> element of vector output.
 
+The kernel will apply the three operations to the input and return the output.
+
+output[i] = input[i] * input[i]
+output[i] = sqrt(output[i])
+output[i] = log[output[i])
+
+####Remark
+
+I play around with operations, loop and so on, but ultimately I just tool 3 simple instructions so see how much the benefit can offset the overhead.
 
 
 ###OpenCL on GPU results
