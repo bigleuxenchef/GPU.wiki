@@ -166,3 +166,7 @@ Device[1] Intel(R) Iris(TM) Graphics 6100 supports OpenCL 1.2
  2.4 Parallel compute units: 48
 CL_DEVICE_TYPE_GPU
 ```
+
+##The Case #3 : Kernel built just in time
+
+[myhellocl](https://github.com/bigleuxenchef/GPU/tree/OSX/myhellocl)
