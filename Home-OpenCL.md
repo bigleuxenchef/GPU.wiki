@@ -20,6 +20,7 @@ My basic use case to get my feet wet was to **measure** how much operations shou
 
 __first and foremost how can I make my first GPU program?__
 
+
 #GPU ‘Hello World’
 
 ### Reusing and adapting what many have done before you
@@ -44,7 +45,7 @@ This is at that very moment I started to discover the true power of OpenCL (or C
 
 #Alleluia
 
-##The Case
+##The Case #1 : demonstrating performance of GPU vs. CPU 👍 
 
 Take a vector of 512,000,000 float and apply to each element the following transformation :
 
@@ -114,3 +115,12 @@ Elapsed time: 11.0872.
 bye ...
 ```
 
+## The Case #2 : demonstrating portability 👍 
+
+Case #1 has achieved portability of code on GPU/CPU
+However I wanted to stress the portability on different Operating System and different HW.
+I am lucky enough to have a Lenovo P310 (i7) with AMD RX480 with ubuntu 16.04. **This is when I went back to basic and to review the architecture of OpenCL/GPU**.The program in Case #1 was built on OSX with everything that seemed standard on Eclipse (I did started first using XCode but I found it weird to use a portable technology like OpenCL on a proprietary environment like XCode). Indeed my code that ran very well on OSX could not run anymore on my other platform, initially I took the skeleton code from internet and it works pretty well, I mainly added logging measurement and change the kernel. I started to realized that the setup of OpenCL was almost working by accident, I did not pay attention but the person who built the code missed few things to make the program truly working.
+
+```
+
+```
