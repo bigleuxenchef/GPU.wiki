@@ -169,7 +169,29 @@ Device[1] Intel(R) Iris(TM) Graphics 6100 supports OpenCL 1.2
  2.4 Parallel compute units: 48
 CL_DEVICE_TYPE_GPU
 ```
+#### MacBook Pro 15"
 
+```
+CL_PLATFORM_VENDOR  |  [0] Apple
+Device[0] Intel(R) Core(TM) i7-6700HQ CPU @ 2.60GHz supports OpenCL 1.2 
+ 1.1 Hardware version: OpenCL 1.2 
+ 1.2 Software version: 1.1
+ 1.3 OpenCL C version: OpenCL C 1.2 
+ 1.4 Parallel compute units: 8
+CL_DEVICE_TYPE_CPU
+Device[1] Intel(R) HD Graphics 530 supports OpenCL 1.2 
+ 2.1 Hardware version: OpenCL 1.2 
+ 2.2 Software version: 1.2(Mar 16 2017 22:07:32)
+ 2.3 OpenCL C version: OpenCL C 1.2 
+ 2.4 Parallel compute units: 24
+CL_DEVICE_TYPE_GPU
+Device[2] AMD Radeon Pro 460 Compute Engine supports OpenCL 1.2 
+ 3.1 Hardware version: OpenCL 1.2 
+ 3.2 Software version: 1.2 (Mar 16 2017 18:19:56)
+ 3.3 OpenCL C version: OpenCL C 1.2 
+ 3.4 Parallel compute units: 16
+CL_DEVICE_TYPE_GPU
+```
 ## The Case #3 : Kernel built just in time
 
 [myhellocl](https://github.com/bigleuxenchef/GPU/tree/OSX/myhellocl)
