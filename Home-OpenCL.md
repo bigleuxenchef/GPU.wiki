@@ -10,7 +10,7 @@ Let's be honest CUDA is way ahead of OpenCL, however history has proven that qua
 
 **Long story short : I have decided to explore OpenCL instead of CUDA.**
 
-#GPU is a reality everywhere today.
+# GPU is a reality everywhere today.
 
 when I started to explore the potential of GPUs, my first question was : "why can't I use my basic graphic card on my macbook pro to prove  the point that GPU has computing power that can significantly outperform CPU for particular  computation”. Ok, you will tell me, I did not want to do any test, engineers have achieved that already thus the graphic card!!! Anyway, I am like a kid, I like to do it by myself and try it by myself and admire what technology can produce.
 
@@ -22,7 +22,7 @@ My basic use case to get my feet wet was to **measure** how much operations shou
 __first and foremost how can I make my first GPU program?__
 
 
-#GPU ‘Hello World’
+# GPU ‘Hello World’
 
 ### Reusing and adapting what many have done before you
 
@@ -46,9 +46,9 @@ This big question will be treated in a different [room](https://github.com/bigle
 
 See below the three cases hat illustrates 
 
-#Alleluia
+# Alleluia
 
-##The Case #1 : demonstrating performance of GPU vs. CPU 👍 
+## The Case #1 : demonstrating performance of GPU vs. CPU 👍 
 
 Take a vector of 512,000,000 float and apply to each element the following transformation :
 
@@ -63,12 +63,12 @@ output[i] = sqrt(output[i]);
 output[i] = log[output[i]);
 ```
 
-####Remark
+#### Remark
 
 I play around with many features of OpenCL, ultimately I just took 3 simple instructions to see how much needs to be consider to offset the overhead (creating kernel, memory management in-out).
 
 
-###OpenCL on GPU results
+### OpenCL on GPU results
 
 ```
 GPU device name : Intel(R) Iris(TM) Graphics 6100 
@@ -93,7 +93,7 @@ Elapsed time: 8.67741.
 bye ...
 ```
 
-###OpenCL on CPU results
+### OpenCL on CPU results
 
 ```
 CPU device name : Intel(R) Core(TM) i5-5257U CPU @ 2.70GHz 
@@ -124,10 +124,10 @@ Case #1 has achieved portability of code on GPU/CPU
 However I wanted to stress the portability on different Operating System and different HW.
 I am lucky enough to have a Lenovo P310 (i7) with AMD RX480 with ubuntu 16.04. **This is when I went back to basic and to review the architecture of OpenCL/GPU** :-1:.The program in Case #1 was built on OSX with everything that seemed standard on Eclipse (I did started first using XCode but I found it weird to use a portable technology like OpenCL on a proprietary environment like XCode). Indeed my code that ran very well on OSX could not run anymore on my other platform, initially I took the skeleton code from internet and it works pretty well, I mainly added logging measurement and change the kernel. I started to realized that the setup of OpenCL was almost working by accident, I did not pay attention but the person who built the code missed few things to make the program truly working.
 
-###Back to Basic :[StatusOpenCL](https://github.com/bigleuxenchef/GPU/tree/master/Status%20Open%20CL)
+### Back to Basic :[StatusOpenCL](https://github.com/bigleuxenchef/GPU/tree/master/Status%20Open%20CL)
 I need to go back to my basic program to read what the status of my envirnment was this is why I play around and build my own version of the status of my OpenCL platoform
 
-####Lenovo P310 with Rx480
+#### Lenovo P310 with Rx480
 
 ```
 CL_PLATFORM_VENDOR  |  [0] Advanced Micro Devices, Inc.
@@ -152,7 +152,7 @@ Device[0] Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz supports OpenCL 2.0 (Build 25)
 CL_DEVICE_TYPE_CPU
 ```
 
-####MacBook Pro 13"
+#### MacBook Pro 13"
 
 ```
 CL_PLATFORM_VENDOR  |  [0] Apple
@@ -170,6 +170,6 @@ Device[1] Intel(R) Iris(TM) Graphics 6100 supports OpenCL 1.2
 CL_DEVICE_TYPE_GPU
 ```
 
-##The Case #3 : Kernel built just in time
+## The Case #3 : Kernel built just in time
 
 [myhellocl](https://github.com/bigleuxenchef/GPU/tree/OSX/myhellocl)
