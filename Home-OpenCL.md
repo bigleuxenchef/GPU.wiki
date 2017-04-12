@@ -21,6 +21,8 @@ My basic use case to get my feet wet was to **measure** how much operations shou
 
 __first and foremost how can I make my first GPU program?__
 
+### ✌️ Note :
+Ironically I have not found a program that can read the configuration of a current machine holistically. I needed several try and error to tune it. First I thought I was not understanding the basics, finally I fix the code my way.
 
 # GPU ‘Hello World’
 
